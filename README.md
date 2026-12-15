@@ -1,6 +1,6 @@
 # idk releases
 
-Releases of [idk](https://idk-ide.com/).
+Releases of [idk](https://idk-ide.com/). Currently in BETA
 
 ## Install
 
